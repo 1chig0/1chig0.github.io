@@ -1,0 +1,11 @@
+{% assign publications = site.publications | sort: 'date' | reverse %}
+<ul class="publication-list">
+{% for publication in publications %}
+  <li>
+    <a href="{% if publication.link %}{{ publication.link }}{% else %}{{ publication.url | relative_url }}{% endif %}"><strong>{{ publication.title | escape }}</strong></a><br>
+    {% for name in publication.authors %}{% if name == site.name %}<strong>{{ name | escape }}</strong>{% else %}{{ name | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}<br>
+    <em>{{ publication.venue | escape }}</em>{% if publication.award %} · <strong>{{ publication.award | escape }}</strong>{% endif %}
+    {% if publication.paperurl and publication.paperurl != publication.link %}<br><a href="{{ publication.paperurl }}">{% if publication.preprint %}Preprint{% else %}Paper{% endif %}</a>{% endif %}
+  </li>
+{% endfor %}
+</ul>

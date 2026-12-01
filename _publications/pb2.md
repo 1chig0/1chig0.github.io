@@ -1,6 +1,7 @@
 ---
 title: "SAWD: Structural-Aware Webshell Detection System with Control Flow Graph"
 collection: publications
+authors: ["Junmin Zhu", "Yizhao Yao", "Xianwen Deng", "Yaoguang Yong", "Yanhao Wang", "Libo Chen", "Zhi Xue", "Ruijie Zhao"]
 permalink: /publication/pb2
 # excerpt: 'This paper is about the number 2. The number 3 is left for future work.'
 date: 2023-07-05

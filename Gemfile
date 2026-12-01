@@ -27,3 +27,6 @@ group :jekyll_plugins do
 end
 
 gem "webrick", "~> 1.8"
+
+# Jekyll 3.9's logger does not initialize Logger's newer fiber-local state.
+gem "logger", "~> 1.5.0"

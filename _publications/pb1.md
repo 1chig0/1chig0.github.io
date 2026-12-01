@@ -1,6 +1,7 @@
 ---
 title: "From Exposed to Exploited: Drawing the Picture of Industrial Control Systems Security Status in the Internet Age."
 collection: publications
+authors: ["Yixiong Wu", "Jianwei Zhuge", "Tingting Yin", "Tianyi Li", "Junmin Zhu", "Guannan Guo", "Yue Liu", "Jianju Hu"]
 permalink: /publication/pb1
 # excerpt: 'This paper is about the number 1. The number 2 is left for future work.'
 date: 2021-11-11
