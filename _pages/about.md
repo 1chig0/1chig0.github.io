@@ -16,6 +16,6 @@ I am a co-captain of [Shellphish](https://shellphish.net/) and previously compet
 
 ## Education
 
-- **Ph.D. in Computer Science**, University of California, Santa Barbara, USA · September 2024–present; expected September 2030.
+- **Ph.D. in Computer Science**, University of California, Santa Barbara, USA · September 2024–present.
 - **M.S. in Cyberspace Security**, Shanghai Jiao Tong University, Shanghai, China · 2020–2023.
 - **B.E. in Information Security**, Northeastern University, Shenyang, China · 2016–2020.
