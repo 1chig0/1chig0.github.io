@@ -10,7 +10,7 @@ redirect_from:
 
 I am a Ph.D. student in Computer Science at [SecLab](https://seclab.cs.ucsb.edu/members/), University of California, Santa Barbara, advised by [Prof. Giovanni Vigna](https://sites.cs.ucsb.edu/~vigna/) and [Prof. Christopher Kruegel](https://sites.cs.ucsb.edu/~chris/).
 
-My research focuses on automated vulnerability discovery, program analysis, and the security of LLM agents and applications, building on my background in software and web security. I explore how LLMs can support vulnerability reasoning and fuzzing through projects such as [DiscoveryGuy](https://support.shellphish.net/blog/2025/09/02/shellphish-x-aixcc-dg/) and [SeedSmith](https://arxiv.org/abs/2607.08949). I also study indirect prompt injection and security evaluation for agents interacting with untrusted information, building on earlier work on [LLM application security](https://doi.org/10.1145/3696630.3728712) and [custom GPTs](https://arxiv.org/abs/2401.00905).
+My research focuses on software security and the security of LLM agents and applications. I develop automated techniques for vulnerability discovery using program analysis, fuzzing, and LLMs. I also study how agents interact with untrusted information, with a focus on indirect prompt injection, security evaluation, and defenses.
 
 I am a co-captain of [Shellphish](https://shellphish.net/) and previously competed with [0ops](https://0ops.sjtu.cn/). As part of Shellphish's DARPA AI Cyber Challenge (AIxCC) team, I helped build [ARTIPHISHELL](https://github.com/shellphish/artiphishell), our autonomous cyber reasoning system.
 
